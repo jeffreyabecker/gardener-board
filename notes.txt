@@ -1,0 +1,12 @@
+
+Common JST Pitches by Series
+
+• 0.8 mm: SUR
+• 1.0 mm: SH, SHD, NSH, NSHD
+• 1.2 mm: ACH
+• 1.25 mm: GH, GHD
+• 1.5 mm: ZH, ZPD, ZE
+• 2.0 mm: PH, PUD
+• 2.5 mm: XH, XA, EH, RCY, SM
+• 3.96 mm: VH
+• 4.0 mm: LEB

@@ -1,0 +1,120 @@
+{
+  "measurementSystem": "metric",
+  "length": 100,
+  "width": 50,
+  "height": 30,
+  "floor": 2,
+  "roof": 2,
+  "wall": 1,
+  "waterProof": false,
+  "sealThickness": 2,
+  "insertThickness": 2,
+  "insertHeight": 4,
+  "insertClearance": 0.04,
+  "showLid": true,
+  "showBase": true,
+  "showGrid": true,
+  "gridSpacing": 10,
+  "cornerRadius": 0.5,
+  "holes": [],
+  "pcbMounts": [
+    {
+      "surface": "bottom",
+      "x": 20,
+      "y": 45,
+      "height": 5,
+      "outerDiameter": 6,
+      "screwDiameter": 2,
+      "chamfer": true
+    },
+    {
+      "surface": "bottom",
+      "x": -20,
+      "y": 45,
+      "height": 5,
+      "outerDiameter": 6,
+      "screwDiameter": 2,
+      "chamfer": true
+    },
+    {
+      "surface": "bottom",
+      "x": 20,
+      "y": -46,
+      "height": 5,
+      "outerDiameter": 6,
+      "screwDiameter": 2,
+      "chamfer": true
+    },
+    {
+      "surface": "bottom",
+      "x": -20,
+      "y": -46,
+      "height": 5,
+      "outerDiameter": 6,
+      "screwDiameter": 2,
+      "chamfer": true
+    }
+  ],
+  "internalWalls": [],
+  "cableClamps": [],
+  "wallMounts": false,
+  "wallMountCount": 4,
+  "wallMountScrewDiameter": 3.98,
+  "lidScrews": false,
+  "lidScrewDiameter": 2.98,
+  "baseLidScrewDiameter": 2.88,
+  "lidScrewHoleType": "blind",
+  "lidScrewHoleDepth": 10,
+  "lidScrewNutWidth": 5.7,
+  "lidScrewNutDepth": 2.5,
+  "lidScrewRecessType": "none",
+  "lidScrewRecessDiameter": 6.2,
+  "lidScrewRecessDepth": 3,
+  "dinRailMount": false,
+  "dinRailOrientation": "horizontal",
+  "dinRailMountWidth": 15,
+  "dinRailScrewDiameter": 3.98,
+  "showDinRailMount": true,
+  "snapFit": {
+    "enabled": true,
+    "preset": 4,
+    "endPercent": 20,
+    "width": 8,
+    "depth": 0.8,
+    "height": 1.2,
+    "clearance": 0.15
+  },
+  "pcbPreview": {
+    "enabled": true,
+    "width": 46,
+    "length": 97,
+    "thickness": 1.6,
+    "componentHeight": 8,
+    "x": 0,
+    "y": 0.5
+  },
+  "baseBedChamfer": 0.6,
+  "lidBedChamfer": 0.6,
+  "lidTopChamfer": 0.4,
+  "name": "headless-pump",
+  "exportSettings": {
+    "format": "stl",
+    "parts": {
+      "base": true,
+      "lid": true,
+      "seal": true,
+      "pcbMounts": true,
+      "dinRail": true,
+      "cableClamps": true
+    },
+    "pcbFootprint": false,
+    "footprintFormat": "kicad",
+    "boards": {
+      "base": true,
+      "lid": true
+    },
+    "clearance": 0.5,
+    "plating": "npth",
+    "annularRing": 0.25
+  }
+}

@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/../libs/Espressif.pretty")(options "")(descr "ESP32-C3-MINI-1, from espressif/kicad-libraries"))
+	(lib (name "EasyEDA")(type "KiCad")(uri "${KIPRJMOD}/../libs/EasyEDA.pretty")(options "")(descr "the parts converted from EasyEDA, shared by every board"))
+	(lib (name "Enclosure")(type "KiCad")(uri "${KIPRJMOD}/../libs/Enclosure.pretty")(options "")(descr "the EasyEnclosure board templates, shared by every board"))
+	(lib (name "Panelization")(type "KiCad")(uri "${KIPRJMOD}/../libs/Panelization.pretty")(options "")(descr "mouse-bite footprints for panelization, from madworm/Panelization.pretty"))
+)
